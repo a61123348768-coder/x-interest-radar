@@ -1,0 +1,58 @@
+{
+  "export_metadata": {
+    "tool": "xarchive",
+    "schema_version": 3,
+    "kind": "cumulative",
+    "exported_at": "2026-05-01T15:30:00+08:00",
+    "user_id": "123",
+    "screen_name": "demo_reader"
+  },
+  "archive_metadata": {},
+  "folders": [{ "id": "sample", "name": "示例" }],
+  "bookmarks": [
+    {
+      "tweet_id": "9007199254740993123",
+      "sort_index": "9007199254740993000",
+      "status": "available",
+      "created_at": "Tue Feb 03 10:20:30 +0000 2026",
+      "full_text": " 本地工具教程 &amp; example\n第二行 ",
+      "lang": "zh",
+      "folders": ["示例"],
+      "folder_ids": ["sample"],
+      "author": {
+        "user_id": "456",
+        "screen_name": "demo_author",
+        "name": "示例作者",
+        "profile_image_url": "https://images.example/avatar.jpg",
+        "verified": false,
+        "followers_count": 0
+      },
+      "metrics": { "likes": 12, "retweets": 3, "replies": 0, "bookmarks": 8, "views": 100 },
+      "entities": {
+        "urls": [
+          { "url": "https://t.co/sample", "expanded_url": "https://WWW.example.com:443/tool", "display_url": "example.com/tool" },
+          { "url": "https://t.co/guide", "expanded_url": "https://example.com/guide" },
+          { "url": "https://t.co/duplicate", "expanded_url": "https://www.example.com/tool" }
+        ],
+        "hashtags": ["本地优先"],
+        "mentions": [{ "screen_name": "demo_dev", "user_id": "789" }]
+      },
+      "media": [{
+        "type": "video",
+        "url": "https://images.example/poster.jpg",
+        "thumbnail_url": "https://images.example/thumbnail.jpg",
+        "alt_text": "工具演示",
+        "variants": [{ "bitrate": 128000, "content_type": "video/mp4", "url": "https://images.example/demo.mp4" }],
+        "duration_ms": 1500
+      }],
+      "quoted_tweet": { "tweet_id": "222", "full_text": "另一个示例", "author": { "screen_name": "demo_quote", "name": "引用作者" } },
+      "card": { "type": "summary", "url": "https://docs.example/", "title": "示例手册", "description": "使用指南" },
+      "_archive": {
+        "first_seen_at": "2026-03-01T00:00:00Z",
+        "last_seen_at": "2026-05-01T00:00:00Z",
+        "content_updated_at": "2026-04-01T00:00:00Z",
+        "folders_updated_at": "2026-03-01T00:00:00Z"
+      }
+    }
+  ]
+}
